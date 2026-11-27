@@ -39,7 +39,6 @@ Actors: Patient, Doctor. Patient use cases: Register, Login, View Doctors, Book 
 ## 3. Prototype / interface mock-up
 The implementation includes a landing page, registration page, login page and role-aware dashboard. A low-fidelity prototype can be represented as:
 
-```text
 +------------------------------------------------------+
 | MediCare                    Login | Register          |
 +------------------------------------------------------+
