@@ -5,7 +5,7 @@ from app.services import AppointmentService
 from app.patterns import UserFactory, AppointmentSubject
 
 
-def test_booking_creates_record_and_notifies_observer():
+def test_booking_creates_record_and_notifies_observer(): 
     repo = Mock()
     repo.create.return_value = 17
     observer = Mock()
