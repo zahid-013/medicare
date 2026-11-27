@@ -1,0 +1,1 @@
+"""MediCare clinic management application."""
