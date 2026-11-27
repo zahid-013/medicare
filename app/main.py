@@ -6,7 +6,6 @@ from app.db import initialize, connect
 from app.patterns import AppointmentRepository
 from app.services import AppointmentService
 
-
 def create_app(test_config=None):
     app = Flask(__name__, template_folder="../templates", static_folder="../static")
     app.config.update(SECRET_KEY=os.environ.get("SECRET_KEY", "dev-secret-change-me"), DATABASE=os.environ.get("DATABASE", "medicare.db"))
