@@ -5,7 +5,7 @@
 **Project:** Clinic Appointment & Patient Management System  
 **Student:** [Your name]  **Roll:** [Your roll]  **Section/Series:** 22 Series
 
-## 1. Introduction
+## 1. Introduction 
 MediCare is a web-based clinic management prototype. It provides patient and doctor accounts, appointment booking and cancellation, and prescription entry. The purpose is to reduce manual appointment coordination and demonstrate a maintainable software development process.
 
 ## 2. Requirements
