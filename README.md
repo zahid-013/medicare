@@ -10,21 +10,12 @@ A Flask + SQLite teaching project for CSE 3206 Software Engineering Sessional. I
 - Doctor prescription entry
 - SQLite persistent storage
 
-## Run locally
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-python -m app.main
-```
-Open http://127.0.0.1:5000. Register one doctor and one patient in separate sessions to test booking. Set `SECRET_KEY` and `DATABASE` environment variables outside local development.
 
 ## Tests
 ```bash
 pytest
 ```
-Coverage is reported by pytest-cov. Browser test is optional: start the app, install Chrome/Chromedriver compatible with Selenium, then run `RUN_SELENIUM=1 pytest tests/test_selenium.py`.
+Coverage is reported by pytest-cov.
 
 ## Design patterns
 1. **Factory Method** – `UserFactory` constructs role-specific users. Rejected alternative: direct role conditionals spread throughout routes, which duplicate construction logic.
